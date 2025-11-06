@@ -1,0 +1,131 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# ==========================
+# Virtual Environments
+# ==========================
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================
+# Build & Distribution
+# ==========================
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+*.eggs/
+wheels/
+
+# ==========================
+# Jupyter Notebooks
+# ==========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==========================
+# IDE / Editors
+# ==========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ==========================
+# Data and Model Files (Large)
+# ==========================
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.xls
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.model
+*.weights
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# ==========================
+# Logs and Temporary Files
+# ==========================
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==========================
+# Operating System
+# ==========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ==========================
+# Node / Web Projects
+# ==========================
+node_modules/
+bower_components/
+dist/
+build/
+
+# ==========================
+# Databases
+# ==========================
+*.sqlite
+*.db
+*.sql
+*.sqlite3
+
+# ==========================
+# Environment & Secrets
+# ==========================
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# ==========================
+# Other
+# ==========================
+*.pdf
+*.mp4
+*.mov
+*.avi
+*.exe
+*.dll
+*.so
+*.jar
+*.gz
+*.bz2
+*.xz
+*.rar
+*.iso
